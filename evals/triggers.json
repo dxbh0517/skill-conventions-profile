@@ -1,0 +1,22 @@
+{
+  "should_trigger": [
+    "write my conventions profile - look at my repos and ask me what you can't tell",
+    "record my project defaults (pnpm, mise, vercel team, neon via marketplace) so new projects use them",
+    "new-project says it can't find a profile, set one up",
+    "validate my profile.yaml",
+    "my defaults changed: we moved hosting to netlify, update the profile",
+    "what should go in my new-project profile for a team that uses gitlab and fly?",
+    "detect my conventions from ~/code and draft the yaml",
+    "add a 'client' tier with clients/<name> folders to my profile"
+  ],
+  "should_not_trigger": [
+    "start a new project called beacon",
+    "sync my templates into this repo",
+    "audit my hosting across all projects",
+    "make a project registry of everything in ~/code",
+    "set up env validation with zod",
+    "add a .editorconfig to this repo",
+    "is this repo set up right?",
+    "rotate the leaked API key"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "conventions-profile",
+  "title": "Conventions Profile",
+  "tagline": "One file with your project defaults, detected from your repos; the new-project skills read it.",
+  "category": "setup",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "node>=20",
+    "bash",
+    "git"
+  ],
+  "works_with": [
+    "new-project",
+    "conventions-sync",
+    "infra-audit",
+    "project-registry"
+  ],
+  "triggers": [
+    "write my conventions profile",
+    "record my project defaults",
+    "validate my profile",
+    "my defaults changed"
+  ]
+}
